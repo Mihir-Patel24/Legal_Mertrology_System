@@ -1,0 +1,30 @@
+# Legal Metrology Core Engine & Compliance Platform
+# Python Dependencies (Python 3.10, 3.11, 3.12+)
+
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-multipart>=0.0.9
+python-dotenv>=1.0.0
+
+# Database (PostgreSQL + SQLite fallback)
+SQLAlchemy>=2.0.25
+psycopg2-binary>=2.9.9
+
+# AI / Neural Parsing & Vision
+groq>=0.5.0
+rapidocr-onnxruntime>=1.3.0
+opencv-python-headless>=4.9.0.80
+numpy>=1.26.0
+Pillow>=10.2.0
+
+# Statutory Notice Generation
+reportlab>=4.1.0
+python-docx>=1.1.0
+
+# Graph Database (Multi-Hop Supply Chain)
+neo4j>=5.18.0
+
+# Utilities
+requests>=2.31.0
+python-jose[cryptography]>=3.3.0
